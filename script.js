@@ -1,10 +1,10 @@
 document.addEventListener('DOMContentLoaded', function() {
-    const penis = document.getElementById('penis');
+    const character = document.getElementById('character');
     let x = 50;
     let y = 50;
     const speed = 5;
 
-    function movePenis() {
+    function moveCharacter() {
         x += speed;
         if (x > window.innerWidth) {
             x = 0;
@@ -13,9 +13,9 @@ document.addEventListener('DOMContentLoaded', function() {
         if (y > window.innerHeight) {
             y = 0;
         }
-        penis.style.left = `${x}px`;
-        penis.style.top = `${y}px`;
+        character.style.left = `${x}px`;
+        character.style.top = `${y}px`;
     }
 
-    setInterval(movePenis, 50);
+    setInterval(moveCharacter, 50);
 });
